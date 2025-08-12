@@ -1,0 +1,24 @@
+CRUD de Contactos con ASP.NET Web Forms y ADO.NET
+
+PASO 1
+create table Contactos(
+Id INT PRIMARY KEY IDENTITY,
+Nombre NVARCHAR(50) NOT NULL,
+Teléfono NVARCHAR(20) NOT NULL,
+Email NVARCHAR(100) NOT NULL
+);
+
+
+PASO 2
+insert into Contactos (Nombre, Telefono, Email)
+values
+('Leonid', '999999999', 'leo@gmail.com'),
+('Silvia', '963852741', 'Silvia@gmail.com'),
+('Flora', '987654321', 'Flora@gmail.com'),
+('Yadri', '912387654', 'Yadri@gmail.com'),
+('Susan', '951753456', 'Susan@gmail.com'),
+('Rolando', '985236147', 'Rolando@gmail.com'),
+('Samuel', '913726485', 'Samuel@gmail.com'),
+('Ingrid', '987321456', 'Ingrid@gmail.com'),
+('Nicolas', '927183462', 'Nicolas@gmail.com'),
+('Caleb', '903469281', 'Caleb@gmail.com');

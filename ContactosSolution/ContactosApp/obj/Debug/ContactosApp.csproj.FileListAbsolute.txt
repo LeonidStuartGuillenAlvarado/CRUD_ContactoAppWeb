@@ -1,0 +1,7 @@
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\bin\ContactosApp.dll.config
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\bin\ContactosApp.dll
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\bin\ContactosApp.pdb
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\obj\Debug\ContactosApp.csproj.AssemblyReference.cache
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\obj\Debug\ContactosApp.csproj.CoreCompileInputs.cache
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\obj\Debug\ContactosApp.dll
+D:\personal\academia\c#\CRUD contactos\ContactosSolution\ContactosApp\obj\Debug\ContactosApp.pdb
